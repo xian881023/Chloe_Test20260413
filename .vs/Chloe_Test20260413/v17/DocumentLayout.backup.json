@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\test\\Chloe_Test20260413\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\controllers\\myofficeacpdcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:controllers\\myofficeacpdcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\repositories\\acpdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:repositories\\acpdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\models\\acpd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:models\\acpd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|c:\\test\\chloe_test20260413\\chloe_test20260413.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D851C1D5-63B3-41CC-92CB-8D3C0D550A1F}|Chloe_Test20260413.csproj|solutionrelative:chloe_test20260413.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyofficeacpdController.cs",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\Controllers\\MyofficeacpdController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MyofficeacpdController.cs",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\Controllers\\MyofficeacpdController.cs",
+              "RelativeToolTip": "Controllers\\MyofficeacpdController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwBsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:03:18.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:57:57.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AcpdRepository.cs",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\Repositories\\AcpdRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AcpdRepository.cs",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\Repositories\\AcpdRepository.cs",
+              "RelativeToolTip": "Repositories\\AcpdRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:44:29.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Acpd.cs",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\Models\\Acpd.cs",
+              "RelativeDocumentMoniker": "Models\\Acpd.cs",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\Models\\Acpd.cs",
+              "RelativeToolTip": "Models\\Acpd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:40:01.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Chloe_Test20260413",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\Chloe_Test20260413.csproj",
+              "RelativeDocumentMoniker": "Chloe_Test20260413.csproj",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\Chloe_Test20260413.csproj",
+              "RelativeToolTip": "Chloe_Test20260413.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T05:34:18.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\test\\Chloe_Test20260413\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\test\\Chloe_Test20260413\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T05:26:49.408Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
